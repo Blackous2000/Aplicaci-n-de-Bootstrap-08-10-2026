@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aumento de sueldo</title>
+    <link rel="stylesheet" href="css/sueldo.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h2>Aumento de sueldo</h2>
+
+        <div class="categorias">
+            <p>1. Soporte</p>
+            <p>2. Gestión de proyectos</p>
+            <p>3. Programador Jr</p>
+            <p>4. Programador Sr</p>
+        </div>
+
+        <label>Sueldo:</label>
+        <input type="text" id="sueldo" placeholder="Ingresa el sueldo">
+
+        <label>Categoría:</label>
+        <select id="categoria">
+            <option value="1">1. Soporte</option>
+            <option value="2">2. Gestión de proyectos</option>
+            <option value="3">3. Programador Jr</option>
+            <option value="4">4. Programador Sr</option>
+        </select>
+
+        <br>
+
+        <button onclick="calcular()">Calcular</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Sueldo anterior</th>
+                    <th>Sueldo nuevo</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabla">
+            </tbody>
+        </table>
+    </div>
+
+    <div class="boton-precios">
+        
+    <button onclick="window.location.href='index.html'">
+    Precios
+    </button>
+
+    </div>
+
+    <script src="./js/sueldo.js"></script>
+
+</body>
+</html>
