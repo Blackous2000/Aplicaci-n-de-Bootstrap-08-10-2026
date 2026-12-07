@@ -1,6 +1,10 @@
 //index.html
 function calcularSueldo() {
-    let sueldos = [[120, 120, 280],[120, 280, 340],[240, 520, 890]];
+    let sueldos = [
+        [120, 120, 280],
+        [120, 280, 340],
+        [240, 520, 890]
+    ];
 
     let puesto = parseInt(document.getElementById("puesto").value);
     let nivel = parseInt(document.getElementById("nivel").value);
