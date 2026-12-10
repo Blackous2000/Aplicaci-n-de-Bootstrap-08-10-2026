@@ -1,4 +1,3 @@
-
 function convertir() {
 
     let cantidad = parseFloat(document.getElementById("cantidad").value);
@@ -12,11 +11,12 @@ function convertir() {
         resultado = cantidad + " metros";
     }
     else if (unidad == "centimetros") {
-        resultado = cantidad * 100 + " centímetros";
+        resultado = (cantidad * 100) + " centímetros";
     }
     else if (unidad == "millas") {
-        resultado = cantidad / 1609.344 + " millas";
+        resultado = (cantidad / 1609.344).toFixed(4) + " millas";
     }
 
     document.getElementById("resultado").innerHTML = resultado;
 }
+
