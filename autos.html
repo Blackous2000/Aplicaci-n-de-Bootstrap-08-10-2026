@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRM Autos</title>
+
+    <link rel="stylesheet" href="css/estiloCars.css">
+
+    <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+</head>
+<body>
+
+    <h1>FRM Autos</h1>
+
+    <label>Nombre del auto:</label>
+    <input type="text" id="nombre">
+
+    <br><br>
+
+    <label>Marca:</label>
+    <input type="text" id="marca">
+
+    <br><br>
+
+    <label>Color:</label>
+    <input type="text" id="color">
+
+    <br><br>
+
+    <label>Fotografía:</label>
+    <input type="file" id="fotoImg" accept="image/*">
+
+    <br><br>
+
+    <button onclick="asignar()">Registrar auto</button>
+
+    <h2>Autos registrados</h2>
+
+    <article id="auto"></article>
+
+    <script src="js/funciones2.js"></script>
+
+</body>
+</html>
