@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Convertidor de unidades</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .contenedor {
+            background-color: white;
+            padding: 30px;
+            border: 2px solid black;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+        }
+
+        input, select, button {
+            padding: 10px;
+            margin: 10px;
+            width: 90%;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Convertidor de unidades</h1>
+
+        <input type="number" id="cantidad" placeholder="Ingresa un número">
+
+        <select id="unidad">
+            <option value="metros">Metros</option>
+            <option value="centimetros">Centímetros</option>
+            <option value="millas">Millas</option>
+        </select>
+
+        <button onclick="convertir()">Convertir</button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="convertidor.js"></script>
+
+</body>
+</html>
+
